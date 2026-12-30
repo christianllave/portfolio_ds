@@ -21,12 +21,10 @@ They all called for statistics/modelling and engineering. The data analyst's rol
 
 **We just know better now.**
 
-My former digital marketing career also moved in a way that consolidated multiple roles into one. Digital marketing used to be brand management and marketing campaigns set in the digital space. By the time I moved to data, the digital marketing career path had combined the jobs of a digital analyst (tracking and measurement), a marketer (campaign and brand management), and a creative (content creation). I once thought it required too many roles; in retrospect, it was a singular role that built value using its own toolbox.
+My former digital marketing career also moved in a way that consolidated multiple roles into one. Digital marketing used to be brand management and marketing campaigns set in the digital space. By the time I moved to data, the digital marketing career path had combined the jobs of a digital analyst (tracking and measurement), a marketer (campaign and brand management), and a creative (content creation). I once thought it required someone to wear too many hats; in retrospect, the crux of the role was still to build financial value using its own toolbox, and not to be a master of each tool.
 
-I now view the data profession the same way. It's better to focus on how each role achieves business value than on excelling at each related specialisation. 
+I now view the data profession the same way. It's better to focus on how each aspect of the role achieves business value than on excelling at each related specialisation. 
 
-### **A dashboard is one of many tools... and syntaxes**
+### **Going beyond dashboards.**
 
-Dashboards still have a place in the analyst's toolkit. 
-
-There's a common sentiment that Large Language Models (LLMs) are good at coding because code is structured text that usually follows some form of syntax. One can argue that visualisation is still involved in these tasks as a form of discovery, simulation, presentation, or monitoring. Visualisation makes exploring datasets and displaying trends easy. Their interactive elements output values based on user input to demonstrate cases. Dashboards also function as easily shareable presentation material. Because dashboards typically use regularly updated data, they often serve as accessible monitoring tools.
+Dashboards still have a place in the analyst's toolkit to speed up discovery, simulation, presentation, or monitoring. Visualisation makes exploring datasets and displaying trends easy. Interactive elements output values based on user input to demonstrate cases. Dashboards also function as easily shareable presentation material. Because dashboards typically use regularly updated data, they often serve as accessible monitoring tools.
